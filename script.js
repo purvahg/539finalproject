@@ -1,13 +1,13 @@
 var collections = [
   {
     images: [
-      { src: "images/image1.JPG", title: "Manoa Falls", description: "A scenic rainforest adventure surrounded by lush tropical greenery, and frequent rain spells. The trail leads to a stunning 150-foot waterfall, making it a popular spot for nature lovers." },
-      { src: "images/image2.JPG", title: "Byodo-In Temple", description: "A peaceful Japanese-inspired temple nestled at the base of Oahu's lush Ko'olau Mountains. Surrounded by koi ponds, and traditional architecture, it's a lovely place for cultural exploration." },
-      { src: "images/image3.JPG", title: "Makapu'u Lighthouse", description: "Scenic paved trail along Oahu's southeastern coastline, offering incredible views of the Pacific Ocean and rugged cliffs." },
-      { src: "images/image4.JPG", title: "Laniakea Beach", description: "A beautiful North Shore beach known for its golden sunsets and peaceful ocean views. The perfect spot to unwind and enjoy a dreamy sunset by the water." },
-      { src: "images/image5.JPG", title: "Diamond Head", description: "A scenic hike through a volcanic crater featuring winding paths, steep staircases, and historic military tunnels. At the summit, you'll get beautiful views of Waikiki, Honolulu, and the coastline." },
-      { src: "images/image6.jpg", title: "Ko'olau Mountain Range", description: "A stunning backdrop to Ho'omaluhia Botanical Garden and offer some of Oahu's most beautiful natural scenery. Perfect for photoshoots!" },
-      { src: "images/image7.jpg", title: "Fireworks!", description: "A magical Friday night tradition in Waikiki! Watch the sky sparkle with colorful fireworks over the ocean as the waves roll in. The perfect way to end a day in paradise." }
+      { src: "image1.JPG", title: "Manoa Falls", description: "A scenic rainforest adventure surrounded by lush tropical greenery, and frequent rain spells. The trail leads to a stunning 150-foot waterfall, making it a popular spot for nature lovers." },
+      { src: "image2.JPG", title: "Byodo-In Temple", description: "A peaceful Japanese-inspired temple nestled at the base of Oahu's lush Ko'olau Mountains. Surrounded by koi ponds, and traditional architecture, it's a lovely place for cultural exploration." },
+      { src: "image3.JPG", title: "Makapu'u Lighthouse", description: "Scenic paved trail along Oahu's southeastern coastline, offering incredible views of the Pacific Ocean and rugged cliffs." },
+      { src: "image4.JPG", title: "Laniakea Beach", description: "A beautiful North Shore beach known for its golden sunsets and peaceful ocean views. The perfect spot to unwind and enjoy a dreamy sunset by the water." },
+      { src: "image5.JPG", title: "Diamond Head", description: "A scenic hike through a volcanic crater featuring winding paths, steep staircases, and historic military tunnels. At the summit, you'll get beautiful views of Waikiki, Honolulu, and the coastline." },
+      { src: "image6.jpg", title: "Ko'olau Mountain Range", description: "A stunning backdrop to Ho'omaluhia Botanical Garden and offer some of Oahu's most beautiful natural scenery. Perfect for photoshoots!" },
+      { src: "image7.jpg", title: "Fireworks!", description: "A magical Friday night tradition in Waikiki! Watch the sky sparkle with colorful fireworks over the ocean as the waves roll in. The perfect way to end a day in paradise." }
     ]
   }
 ];
@@ -18,13 +18,13 @@ var tickSpace = 14;         // 2px tick + 12px space
 var gridView = false;
 var modalTrigger = null;
 var itineraryPhotos = [
-  "images/act7.JPG", "images/act2.JPG", "images/act14.JPG",
-  "images/act5.JPG", "images/act17.JPG",
-  "images/act1.JPG", "images/act9.JPG", "images/act19.JPG",
-  "images/act4.jpg", "images/act16.JPG",
-  "images/act11.JPG", "images/act3.JPG", "images/act18.JPG",
-  "images/act8.JPG", "images/act13.JPG",
-  "images/act6.JPG", "images/act10.JPG", "images/act15.JPG"
+  "act7.JPG", "act2.JPG", "act14.JPG",
+  "act5.JPG", "act17.JPG",
+  "act1.JPG", "act9.JPG", "act19.JPG",
+  "act4.jpg", "act16.JPG",
+  "act11.JPG", "act3.JPG", "act18.JPG",
+  "act8.JPG", "act13.JPG",
+  "act6.JPG", "act10.JPG", "act15.JPG"
 ];
 var itineraryDescriptions = [
   "Enjoy skyline views downtown.", "Catch sunsets and fresh juices.", "Have some delicious mango sticky rice at the end of the day!",
