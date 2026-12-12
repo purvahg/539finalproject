@@ -8,12 +8,13 @@
 </head>
 
 <body class="gallery-page">
-  <header class="site-header">
+  <header class="site-header" aria-label="Photo Diaries site header">
     <a class="site-name" href="collections.html">My Photo Diaries</a>
   </header>
   <hr class="site-rule">
 
-  <header class="page-header">
+  <main aria-label="Oahu photo gallery">
+  <div class="page-header">
     <div class="gallery-view-controls">
       <a class="backbutton" href="collections.html" aria-label="Back to collections">
         <svg class="back-chevron" viewBox="0 0 10 16" aria-hidden="true" focusable="false">
@@ -27,7 +28,7 @@
         <svg class="slideshow-view-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m10 9 5 3-5 3z"/></svg>
       </button>
     </div>
-  </header>
+  </div>
 
   <div id="carousel"></div>
 
@@ -37,8 +38,8 @@
 
   <section id="caption" aria-live="polite">
     <div>
-      <h2 id="caption-title"></h2>
-      <p id="caption-description"></p>
+      <h2 id="caption-title">Manoa Falls</h2>
+      <p id="caption-description">A scenic rainforest adventure surrounded by lush tropical greenery, and frequent rain spells. The trail leads to a stunning 150-foot waterfall, making it a popular spot for nature lovers.</p>
     </div>
   </section>
 
@@ -46,6 +47,7 @@
     <h2 id="itinerary-heading">A few moments from the trip</h2>
     <div id="itinerary-activities"></div>
   </section>
+  </main>
 
   <div id="image-modal" class="image-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
     <div class="image-modal-panel">
@@ -54,8 +56,8 @@
       </button>
       <img id="modal-image" class="modal-image" src="" alt="">
       <div class="modal-caption">
-        <h2 id="modal-title"></h2>
-        <p id="modal-description"></p>
+        <h2 id="modal-title">Photo details</h2>
+        <p id="modal-description">Select a photo to view its details.</p>
       </div>
     </div>
   </div>
